@@ -18,3 +18,14 @@ private/
 
 # Cursor local project notes (optional)
 .cursor/
+
+# Pi coding agent — never commit secrets or session state
+dot_pi/auth.json
+dot_pi/sessions/
+dot_pi/bin/
+dot_pi/install/
+dot_pi/releases/
+dot_pi/current-version
+dot_pi/managed-install.json
+dot_pi/extensions/
+dot_pi/models-store.json

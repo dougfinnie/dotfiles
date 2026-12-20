@@ -1,0 +1,15 @@
+{
+  "lastChangelogVersion": "1.9.1",
+  "defaultProvider": "openrouter",
+  "defaultModel": "moonshotai/kimi-k2.6",
+  "packages": [
+    "npm:pi-compact-thinking",
+    "npm:pi-rtk-optimizer",
+    "npm:pi-subagents"
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-rtk-optimizer\",\"scope\":\"user\"}": "0.9.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0"
+  },
+  "radiusIntroShown": true
+}

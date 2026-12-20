@@ -69,7 +69,30 @@ sudo dnf install bat eza fd-find zsh-autosuggestions zsh-syntax-highlighting
 - Prefer **Linux line endings** in this repo (`git config core.autocrlf input` on Windows if you clone from Windows tools).
 - Clipboard and paths differ from native Linux; keep machine-specific bits in chezmoi **templates** or **data** rather than separate branches.
 
-## Bootstrap
+## Pi (Coding Agent) Configuration
+
+This repo also holds your **pi** configuration for the coding-agent harness:
+
+- `dot_pi/agent/settings.json` — default provider, model, installed packages.
+- `dot_pi/agent/compact-thinking.json` — thinking preferences.
+- `dot_pi/agent/trust.json` — trusted workspace paths (`/home/doug/bunnie-infra`).
+
+These live under `~/.pi/agent/`. They are **not** part of the main dotfiles tree; they're managed by chezmoi as `dot_pi/agent/...`. Never commit `dot_pi/auth.json` or any session state files.
+
+### Adding / Updating pi Config
+
+```bash
+# Clone from Forgejo (cursor is now a collaborator on this repo)
+chmod +x bootstrap.sh
+./bootstrap.sh
+# Then copy the agent config into the source tree:
+git add dot_pi/agent/
+git commit -m "feat(pi): add coding-agent settings"
+```
+
+After cloning, run `chezmoi apply` if you haven't yet applied the template.
+
+## Principles
 
 From a fresh clone:
 
